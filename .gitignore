@@ -1,0 +1,9 @@
+checkpoints/
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pt
+*.pth
+*.ckpt

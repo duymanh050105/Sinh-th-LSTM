@@ -1,6 +1,6 @@
 """Đánh giá và so sánh các mô hình đã huấn luyện.
 
-Chạy:  python scripts/evaluate.py [--models lstm gru transformer] [--n 200] [--couplets 2 4]
+Chạy:  python scripts/evaluate.py [--models lstm gru rnn] [--n 200] [--couplets 2 4]
 Với mỗi mô hình (cần có checkpoints/<model>/best.pt):
   1. loss, perplexity, độ chính xác ký tự trên tập val và test;
   2. sinh n bài (ép 6/8 tiếng và tự do) rồi đếm tỉ lệ bài đúng luật lục bát, lỗi đầu tiên gặp,

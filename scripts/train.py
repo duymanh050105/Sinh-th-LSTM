@@ -1,6 +1,6 @@
 """Huấn luyện mô hình ngôn ngữ mức ký tự trên thơ lục bát.
 
-Chạy:  python scripts/train.py --model lstm|gru|rnn|transformer [--epochs 100] [--resume]
+Chạy:  python scripts/train.py --model lstm|gru|rnn [--epochs 100] [--resume]
 Lưu vào checkpoints/<model>/: best.pt (val loss thấp nhất), last.pt (mỗi epoch),
                               vocab.json, log.csv
 """
@@ -77,7 +77,6 @@ def main():
     cfg = yaml.safe_load(open(args.config, encoding="utf-8"))
     cfg["epochs"] = args.epochs or cfg["epochs"]
     arch, params, lr0 = args.model, cfg["models"][args.model], cfg["lr"][args.model]
-    assert arch != "transformer" or cfg["seq_len"] <= params["max_len"], "max_len phải >= seq_len"
     patience = args.patience if args.patience is not None else cfg.get("early_stop_patience", 0)
 
     torch.manual_seed(cfg["seed"])

@@ -1,8 +1,8 @@
 """Gộp + lọc thơ lục bát từ nhiều nguồn -> data/processed/{train,val,test}.txt
 
 Nguồn:
-  fsoft     data/extracted/poems_dataset.csv        (fsoft-ailab/Poem-Generator)
-  phamson02 data/raw_phamson02/poems_dataset.csv    (phamson02/vietnamese-poetry-corpus)
+  fsoft     data/raw/fsoft/poems_dataset.csv        (fsoft-ailab/Poem-Generator)
+  phamson02 data/raw/phamson02/poems_dataset.csv    (phamson02/vietnamese-poetry-corpus)
 (truongpdd/vietnamese_poetry trùng 100% với fsoft nên không dùng.)
 
 Chạy: python scripts/prepare_data.py [--loose]
@@ -20,8 +20,8 @@ sys.path.insert(0, str(ROOT))
 from lucbat.rules import clean_line, segment_luc_bat  # noqa: E402
 
 SOURCES = [
-    ("fsoft", "data/extracted/poems_dataset.csv", "luc bat"),
-    ("phamson02", "data/raw_phamson02/poems_dataset.csv", "lục bát"),
+    ("fsoft", "data/raw/fsoft/poems_dataset.csv", "luc bat"),
+    ("phamson02", "data/raw/phamson02/poems_dataset.csv", "lục bát"),
 ]
 
 

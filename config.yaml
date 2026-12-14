@@ -1,18 +1,38 @@
 data_dir: data/processed
-checkpoint_dir: checkpoints
+checkpoint_dir: checkpoints   # mỗi mô hình lưu ở checkpoints/<tên mô hình>/
 
-# mô hình
-embed_size: 256
-hidden_size: 512
-num_layers: 3
-dropout: 0.3
+# kiến trúc từng mô hình (chọn bằng --model lstm | gru | rnn | transformer)
+models:
+  lstm:
+    embed_size: 256
+    hidden_size: 512
+    num_layers: 3
+    dropout: 0.3
+  gru:                  # hidden 600 để số tham số xấp xỉ LSTM (~5,85 triệu)
+    embed_size: 256
+    hidden_size: 600
+    num_layers: 3
+    dropout: 0.3
+  rnn:                  # RNN thuần (tanh, không cổng) làm mốc so sánh; hidden 1056 để ~6,1 triệu tham số
+    embed_size: 256
+    hidden_size: 1056
+    num_layers: 3
+    dropout: 0.3
+  transformer:          # max_len phải >= seq_len
+    d_model: 288
+    num_heads: 8
+    ff_size: 1152
+    num_layers: 6
+    dropout: 0.1
+    max_len: 128
 
-# huấn luyện
+# huấn luyện (dùng chung cho cả ba mô hình)
 seq_len: 128
 stride: 64
 batch_size: 128
 epochs: 100
-lr: 0.002
+early_stop_patience: 15  # dừng nếu val loss không cải thiện sau 15 epoch (0 = tắt)
+lr: {lstm: 0.002, gru: 0.001, rnn: 0.0005, transformer: 0.001}
 weight_decay: 0.01  # AdamW; lr: warmup rồi cosine về 5%
-grad_clip: 5.0
+grad_clip: 1.0
 seed: 42

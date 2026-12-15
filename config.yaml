@@ -25,7 +25,7 @@ stride: 64
 batch_size: 128
 epochs: 100
 early_stop_patience: 15  # dừng nếu val loss không cải thiện sau 15 epoch (0 = tắt)
-lr: {lstm: 0.002, gru: 0.001, rnn: 0.0005}
+lr: {lstm: 0.002, gru: 0.0003, rnn: 0.0003}
 weight_decay: 0.01  # AdamW; lr: warmup rồi cosine về 5%
 grad_clip: 1.0
 seed: 42

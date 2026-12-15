@@ -1,0 +1,1282 @@
+mô hình=lstm | device=cuda | vocab=94 | train=17,726,266 ký tự | val=933,684
+tham số: 5,851,742
+  epoch 1 bước 0/2163 loss 4.5320
+  epoch 1 bước 200/2163 loss 3.0804
+  epoch 1 bước 400/2163 loss 2.5058
+  epoch 1 bước 600/2163 loss 2.2467
+  epoch 1 bước 800/2163 loss 2.0922
+  epoch 1 bước 1000/2163 loss 1.9881
+  epoch 1 bước 1200/2163 loss 1.9108
+  epoch 1 bước 1400/2163 loss 1.8505
+  epoch 1 bước 1600/2163 loss 1.8016
+  epoch 1 bước 1800/2163 loss 1.7606
+  epoch 1 bước 2000/2163 loss 1.7253
+epoch 1/100 | train 1.7002 | val 1.3300 (ppl 3.78, acc 0.606) | 132s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.3300)
+  epoch 2 bước 0/2163 loss 1.3836
+  epoch 2 bước 200/2163 loss 1.3758
+  epoch 2 bước 400/2163 loss 1.3692
+  epoch 2 bước 600/2163 loss 1.3627
+  epoch 2 bước 800/2163 loss 1.3574
+  epoch 2 bước 1000/2163 loss 1.3521
+  epoch 2 bước 1200/2163 loss 1.3476
+  epoch 2 bước 1400/2163 loss 1.3433
+  epoch 2 bước 1600/2163 loss 1.3397
+  epoch 2 bước 1800/2163 loss 1.3359
+  epoch 2 bước 2000/2163 loss 1.3326
+epoch 2/100 | train 1.3299 | val 1.2407 (ppl 3.46, acc 0.631) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.2407)
+  epoch 3 bước 0/2163 loss 1.3077
+  epoch 3 bước 200/2163 loss 1.2919
+  epoch 3 bước 400/2163 loss 1.2897
+  epoch 3 bước 600/2163 loss 1.2879
+  epoch 3 bước 800/2163 loss 1.2860
+  epoch 3 bước 1000/2163 loss 1.2844
+  epoch 3 bước 1200/2163 loss 1.2827
+  epoch 3 bước 1400/2163 loss 1.2811
+  epoch 3 bước 1600/2163 loss 1.2797
+  epoch 3 bước 1800/2163 loss 1.2782
+  epoch 3 bước 2000/2163 loss 1.2770
+epoch 3/100 | train 1.2759 | val 1.2096 (ppl 3.35, acc 0.640) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.2096)
+  epoch 4 bước 0/2163 loss 1.2548
+  epoch 4 bước 200/2163 loss 1.2580
+  epoch 4 bước 400/2163 loss 1.2570
+  epoch 4 bước 600/2163 loss 1.2564
+  epoch 4 bước 800/2163 loss 1.2552
+  epoch 4 bước 1000/2163 loss 1.2547
+  epoch 4 bước 1200/2163 loss 1.2540
+  epoch 4 bước 1400/2163 loss 1.2533
+  epoch 4 bước 1600/2163 loss 1.2524
+  epoch 4 bước 1800/2163 loss 1.2516
+  epoch 4 bước 2000/2163 loss 1.2506
+epoch 4/100 | train 1.2502 | val 1.1899 (ppl 3.29, acc 0.646) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1899)
+  epoch 5 bước 0/2163 loss 1.2248
+  epoch 5 bước 200/2163 loss 1.2377
+  epoch 5 bước 400/2163 loss 1.2374
+  epoch 5 bước 600/2163 loss 1.2368
+  epoch 5 bước 800/2163 loss 1.2367
+  epoch 5 bước 1000/2163 loss 1.2366
+  epoch 5 bước 1200/2163 loss 1.2363
+  epoch 5 bước 1400/2163 loss 1.2358
+  epoch 5 bước 1600/2163 loss 1.2355
+  epoch 5 bước 1800/2163 loss 1.2348
+  epoch 5 bước 2000/2163 loss 1.2340
+epoch 5/100 | train 1.2336 | val 1.1781 (ppl 3.25, acc 0.649) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1781)
+  epoch 6 bước 0/2163 loss 1.2373
+  epoch 6 bước 200/2163 loss 1.2222
+  epoch 6 bước 400/2163 loss 1.2226
+  epoch 6 bước 600/2163 loss 1.2230
+  epoch 6 bước 800/2163 loss 1.2231
+  epoch 6 bước 1000/2163 loss 1.2226
+  epoch 6 bước 1200/2163 loss 1.2220
+  epoch 6 bước 1400/2163 loss 1.2221
+  epoch 6 bước 1600/2163 loss 1.2217
+  epoch 6 bước 1800/2163 loss 1.2214
+  epoch 6 bước 2000/2163 loss 1.2211
+epoch 6/100 | train 1.2209 | val 1.1681 (ppl 3.22, acc 0.652) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1681)
+  epoch 7 bước 0/2163 loss 1.2228
+  epoch 7 bước 200/2163 loss 1.2127
+  epoch 7 bước 400/2163 loss 1.2135
+  epoch 7 bước 600/2163 loss 1.2133
+  epoch 7 bước 800/2163 loss 1.2131
+  epoch 7 bước 1000/2163 loss 1.2127
+  epoch 7 bước 1200/2163 loss 1.2120
+  epoch 7 bước 1400/2163 loss 1.2120
+  epoch 7 bước 1600/2163 loss 1.2119
+  epoch 7 bước 1800/2163 loss 1.2118
+  epoch 7 bước 2000/2163 loss 1.2114
+epoch 7/100 | train 1.2113 | val 1.1617 (ppl 3.20, acc 0.654) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1617)
+  epoch 8 bước 0/2163 loss 1.2233
+  epoch 8 bước 200/2163 loss 1.2048
+  epoch 8 bước 400/2163 loss 1.2050
+  epoch 8 bước 600/2163 loss 1.2049
+  epoch 8 bước 800/2163 loss 1.2047
+  epoch 8 bước 1000/2163 loss 1.2044
+  epoch 8 bước 1200/2163 loss 1.2043
+  epoch 8 bước 1400/2163 loss 1.2042
+  epoch 8 bước 1600/2163 loss 1.2037
+  epoch 8 bước 1800/2163 loss 1.2035
+  epoch 8 bước 2000/2163 loss 1.2032
+epoch 8/100 | train 1.2031 | val 1.1538 (ppl 3.17, acc 0.656) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1538)
+  epoch 9 bước 0/2163 loss 1.2027
+  epoch 9 bước 200/2163 loss 1.1948
+  epoch 9 bước 400/2163 loss 1.1952
+  epoch 9 bước 600/2163 loss 1.1964
+  epoch 9 bước 800/2163 loss 1.1965
+  epoch 9 bước 1000/2163 loss 1.1968
+  epoch 9 bước 1200/2163 loss 1.1965
+  epoch 9 bước 1400/2163 loss 1.1962
+  epoch 9 bước 1600/2163 loss 1.1962
+  epoch 9 bước 1800/2163 loss 1.1961
+  epoch 9 bước 2000/2163 loss 1.1959
+epoch 9/100 | train 1.1957 | val 1.1485 (ppl 3.15, acc 0.658) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1485)
+  epoch 10 bước 0/2163 loss 1.2090
+  epoch 10 bước 200/2163 loss 1.1880
+  epoch 10 bước 400/2163 loss 1.1881
+  epoch 10 bước 600/2163 loss 1.1891
+  epoch 10 bước 800/2163 loss 1.1897
+  epoch 10 bước 1000/2163 loss 1.1899
+  epoch 10 bước 1200/2163 loss 1.1898
+  epoch 10 bước 1400/2163 loss 1.1897
+  epoch 10 bước 1600/2163 loss 1.1895
+  epoch 10 bước 1800/2163 loss 1.1895
+  epoch 10 bước 2000/2163 loss 1.1895
+epoch 10/100 | train 1.1892 | val 1.1431 (ppl 3.14, acc 0.659) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1431)
+  epoch 11 bước 0/2163 loss 1.1845
+  epoch 11 bước 200/2163 loss 1.1867
+  epoch 11 bước 400/2163 loss 1.1854
+  epoch 11 bước 600/2163 loss 1.1847
+  epoch 11 bước 800/2163 loss 1.1847
+  epoch 11 bước 1000/2163 loss 1.1843
+  epoch 11 bước 1200/2163 loss 1.1844
+  epoch 11 bước 1400/2163 loss 1.1843
+  epoch 11 bước 1600/2163 loss 1.1840
+  epoch 11 bước 1800/2163 loss 1.1840
+  epoch 11 bước 2000/2163 loss 1.1839
+epoch 11/100 | train 1.1839 | val 1.1395 (ppl 3.13, acc 0.660) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1395)
+  epoch 12 bước 0/2163 loss 1.1757
+  epoch 12 bước 200/2163 loss 1.1772
+  epoch 12 bước 400/2163 loss 1.1786
+  epoch 12 bước 600/2163 loss 1.1792
+  epoch 12 bước 800/2163 loss 1.1796
+  epoch 12 bước 1000/2163 loss 1.1793
+  epoch 12 bước 1200/2163 loss 1.1793
+  epoch 12 bước 1400/2163 loss 1.1792
+  epoch 12 bước 1600/2163 loss 1.1793
+  epoch 12 bước 1800/2163 loss 1.1792
+  epoch 12 bước 2000/2163 loss 1.1791
+epoch 12/100 | train 1.1791 | val 1.1370 (ppl 3.12, acc 0.661) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1370)
+  epoch 13 bước 0/2163 loss 1.1731
+  epoch 13 bước 200/2163 loss 1.1734
+  epoch 13 bước 400/2163 loss 1.1732
+  epoch 13 bước 600/2163 loss 1.1736
+  epoch 13 bước 800/2163 loss 1.1743
+  epoch 13 bước 1000/2163 loss 1.1745
+  epoch 13 bước 1200/2163 loss 1.1746
+  epoch 13 bước 1400/2163 loss 1.1744
+  epoch 13 bước 1600/2163 loss 1.1744
+  epoch 13 bước 1800/2163 loss 1.1747
+  epoch 13 bước 2000/2163 loss 1.1745
+epoch 13/100 | train 1.1744 | val 1.1341 (ppl 3.11, acc 0.662) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1341)
+  epoch 14 bước 0/2163 loss 1.1619
+  epoch 14 bước 200/2163 loss 1.1693
+  epoch 14 bước 400/2163 loss 1.1699
+  epoch 14 bước 600/2163 loss 1.1702
+  epoch 14 bước 800/2163 loss 1.1703
+  epoch 14 bước 1000/2163 loss 1.1711
+  epoch 14 bước 1200/2163 loss 1.1715
+  epoch 14 bước 1400/2163 loss 1.1714
+  epoch 14 bước 1600/2163 loss 1.1711
+  epoch 14 bước 1800/2163 loss 1.1711
+  epoch 14 bước 2000/2163 loss 1.1710
+epoch 14/100 | train 1.1710 | val 1.1298 (ppl 3.10, acc 0.663) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1298)
+  epoch 15 bước 0/2163 loss 1.1722
+  epoch 15 bước 200/2163 loss 1.1655
+  epoch 15 bước 400/2163 loss 1.1656
+  epoch 15 bước 600/2163 loss 1.1659
+  epoch 15 bước 800/2163 loss 1.1660
+  epoch 15 bước 1000/2163 loss 1.1662
+  epoch 15 bước 1200/2163 loss 1.1663
+  epoch 15 bước 1400/2163 loss 1.1663
+  epoch 15 bước 1600/2163 loss 1.1665
+  epoch 15 bước 1800/2163 loss 1.1666
+  epoch 15 bước 2000/2163 loss 1.1665
+epoch 15/100 | train 1.1667 | val 1.1274 (ppl 3.09, acc 0.664) | 134s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1274)
+  epoch 16 bước 0/2163 loss 1.1573
+  epoch 16 bước 200/2163 loss 1.1616
+  epoch 16 bước 400/2163 loss 1.1613
+  epoch 16 bước 600/2163 loss 1.1622
+  epoch 16 bước 800/2163 loss 1.1621
+  epoch 16 bước 1000/2163 loss 1.1621
+  epoch 16 bước 1200/2163 loss 1.1623
+  epoch 16 bước 1400/2163 loss 1.1625
+  epoch 16 bước 1600/2163 loss 1.1626
+  epoch 16 bước 1800/2163 loss 1.1627
+  epoch 16 bước 2000/2163 loss 1.1630
+epoch 16/100 | train 1.1629 | val 1.1256 (ppl 3.08, acc 0.664) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1256)
+  epoch 17 bước 0/2163 loss 1.1511
+  epoch 17 bước 200/2163 loss 1.1581
+  epoch 17 bước 400/2163 loss 1.1584
+  epoch 17 bước 600/2163 loss 1.1591
+  epoch 17 bước 800/2163 loss 1.1595
+  epoch 17 bước 1000/2163 loss 1.1596
+  epoch 17 bước 1200/2163 loss 1.1595
+  epoch 17 bước 1400/2163 loss 1.1594
+  epoch 17 bước 1600/2163 loss 1.1597
+  epoch 17 bước 1800/2163 loss 1.1599
+  epoch 17 bước 2000/2163 loss 1.1599
+epoch 17/100 | train 1.1600 | val 1.1228 (ppl 3.07, acc 0.665) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1228)
+  epoch 18 bước 0/2163 loss 1.1624
+  epoch 18 bước 200/2163 loss 1.1551
+  epoch 18 bước 400/2163 loss 1.1557
+  epoch 18 bước 600/2163 loss 1.1559
+  epoch 18 bước 800/2163 loss 1.1562
+  epoch 18 bước 1000/2163 loss 1.1566
+  epoch 18 bước 1200/2163 loss 1.1567
+  epoch 18 bước 1400/2163 loss 1.1568
+  epoch 18 bước 1600/2163 loss 1.1568
+  epoch 18 bước 1800/2163 loss 1.1568
+  epoch 18 bước 2000/2163 loss 1.1566
+epoch 18/100 | train 1.1566 | val 1.1200 (ppl 3.06, acc 0.666) | 140s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1200)
+  epoch 19 bước 0/2163 loss 1.1399
+  epoch 19 bước 200/2163 loss 1.1515
+  epoch 19 bước 400/2163 loss 1.1525
+  epoch 19 bước 600/2163 loss 1.1520
+  epoch 19 bước 800/2163 loss 1.1524
+  epoch 19 bước 1000/2163 loss 1.1526
+  epoch 19 bước 1200/2163 loss 1.1524
+  epoch 19 bước 1400/2163 loss 1.1529
+  epoch 19 bước 1600/2163 loss 1.1534
+  epoch 19 bước 1800/2163 loss 1.1535
+  epoch 19 bước 2000/2163 loss 1.1537
+epoch 19/100 | train 1.1538 | val 1.1190 (ppl 3.06, acc 0.667) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1190)
+  epoch 20 bước 0/2163 loss 1.1431
+  epoch 20 bước 200/2163 loss 1.1508
+  epoch 20 bước 400/2163 loss 1.1508
+  epoch 20 bước 600/2163 loss 1.1506
+  epoch 20 bước 800/2163 loss 1.1511
+  epoch 20 bước 1000/2163 loss 1.1510
+  epoch 20 bước 1200/2163 loss 1.1511
+  epoch 20 bước 1400/2163 loss 1.1511
+  epoch 20 bước 1600/2163 loss 1.1509
+  epoch 20 bước 1800/2163 loss 1.1510
+  epoch 20 bước 2000/2163 loss 1.1511
+epoch 20/100 | train 1.1511 | val 1.1158 (ppl 3.05, acc 0.667) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1158)
+  epoch 21 bước 0/2163 loss 1.1400
+  epoch 21 bước 200/2163 loss 1.1464
+  epoch 21 bước 400/2163 loss 1.1480
+  epoch 21 bước 600/2163 loss 1.1477
+  epoch 21 bước 800/2163 loss 1.1480
+  epoch 21 bước 1000/2163 loss 1.1480
+  epoch 21 bước 1200/2163 loss 1.1482
+  epoch 21 bước 1400/2163 loss 1.1483
+  epoch 21 bước 1600/2163 loss 1.1483
+  epoch 21 bước 1800/2163 loss 1.1483
+  epoch 21 bước 2000/2163 loss 1.1483
+epoch 21/100 | train 1.1485 | val 1.1147 (ppl 3.05, acc 0.668) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1147)
+  epoch 22 bước 0/2163 loss 1.1449
+  epoch 22 bước 200/2163 loss 1.1435
+  epoch 22 bước 400/2163 loss 1.1442
+  epoch 22 bước 600/2163 loss 1.1443
+  epoch 22 bước 800/2163 loss 1.1444
+  epoch 22 bước 1000/2163 loss 1.1448
+  epoch 22 bước 1200/2163 loss 1.1451
+  epoch 22 bước 1400/2163 loss 1.1452
+  epoch 22 bước 1600/2163 loss 1.1456
+  epoch 22 bước 1800/2163 loss 1.1457
+  epoch 22 bước 2000/2163 loss 1.1458
+epoch 22/100 | train 1.1459 | val 1.1138 (ppl 3.05, acc 0.668) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1138)
+  epoch 23 bước 0/2163 loss 1.1397
+  epoch 23 bước 200/2163 loss 1.1440
+  epoch 23 bước 400/2163 loss 1.1427
+  epoch 23 bước 600/2163 loss 1.1423
+  epoch 23 bước 800/2163 loss 1.1431
+  epoch 23 bước 1000/2163 loss 1.1430
+  epoch 23 bước 1200/2163 loss 1.1430
+  epoch 23 bước 1400/2163 loss 1.1432
+  epoch 23 bước 1600/2163 loss 1.1438
+  epoch 23 bước 1800/2163 loss 1.1439
+  epoch 23 bước 2000/2163 loss 1.1440
+epoch 23/100 | train 1.1442 | val 1.1122 (ppl 3.04, acc 0.668) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1122)
+  epoch 24 bước 0/2163 loss 1.1378
+  epoch 24 bước 200/2163 loss 1.1381
+  epoch 24 bước 400/2163 loss 1.1379
+  epoch 24 bước 600/2163 loss 1.1388
+  epoch 24 bước 800/2163 loss 1.1394
+  epoch 24 bước 1000/2163 loss 1.1400
+  epoch 24 bước 1200/2163 loss 1.1404
+  epoch 24 bước 1400/2163 loss 1.1406
+  epoch 24 bước 1600/2163 loss 1.1408
+  epoch 24 bước 1800/2163 loss 1.1410
+  epoch 24 bước 2000/2163 loss 1.1412
+epoch 24/100 | train 1.1413 | val 1.1113 (ppl 3.04, acc 0.669) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1113)
+  epoch 25 bước 0/2163 loss 1.1182
+  epoch 25 bước 200/2163 loss 1.1361
+  epoch 25 bước 400/2163 loss 1.1356
+  epoch 25 bước 600/2163 loss 1.1364
+  epoch 25 bước 800/2163 loss 1.1369
+  epoch 25 bước 1000/2163 loss 1.1373
+  epoch 25 bước 1200/2163 loss 1.1377
+  epoch 25 bước 1400/2163 loss 1.1382
+  epoch 25 bước 1600/2163 loss 1.1385
+  epoch 25 bước 1800/2163 loss 1.1388
+  epoch 25 bước 2000/2163 loss 1.1390
+epoch 25/100 | train 1.1392 | val 1.1097 (ppl 3.03, acc 0.669) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1097)
+  epoch 26 bước 0/2163 loss 1.1108
+  epoch 26 bước 200/2163 loss 1.1339
+  epoch 26 bước 400/2163 loss 1.1346
+  epoch 26 bước 600/2163 loss 1.1363
+  epoch 26 bước 800/2163 loss 1.1370
+  epoch 26 bước 1000/2163 loss 1.1370
+  epoch 26 bước 1200/2163 loss 1.1374
+  epoch 26 bước 1400/2163 loss 1.1373
+  epoch 26 bước 1600/2163 loss 1.1372
+  epoch 26 bước 1800/2163 loss 1.1373
+  epoch 26 bước 2000/2163 loss 1.1374
+epoch 26/100 | train 1.1375 | val 1.1077 (ppl 3.03, acc 0.670) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1077)
+  epoch 27 bước 0/2163 loss 1.1214
+  epoch 27 bước 200/2163 loss 1.1316
+  epoch 27 bước 400/2163 loss 1.1328
+  epoch 27 bước 600/2163 loss 1.1333
+  epoch 27 bước 800/2163 loss 1.1337
+  epoch 27 bước 1000/2163 loss 1.1342
+  epoch 27 bước 1200/2163 loss 1.1347
+  epoch 27 bước 1400/2163 loss 1.1350
+  epoch 27 bước 1600/2163 loss 1.1353
+  epoch 27 bước 1800/2163 loss 1.1355
+  epoch 27 bước 2000/2163 loss 1.1356
+epoch 27/100 | train 1.1354 | val 1.1061 (ppl 3.02, acc 0.670) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1061)
+  epoch 28 bước 0/2163 loss 1.1512
+  epoch 28 bước 200/2163 loss 1.1316
+  epoch 28 bước 400/2163 loss 1.1313
+  epoch 28 bước 600/2163 loss 1.1324
+  epoch 28 bước 800/2163 loss 1.1323
+  epoch 28 bước 1000/2163 loss 1.1322
+  epoch 28 bước 1200/2163 loss 1.1324
+  epoch 28 bước 1400/2163 loss 1.1326
+  epoch 28 bước 1600/2163 loss 1.1330
+  epoch 28 bước 1800/2163 loss 1.1330
+  epoch 28 bước 2000/2163 loss 1.1331
+epoch 28/100 | train 1.1332 | val 1.1055 (ppl 3.02, acc 0.670) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1055)
+  epoch 29 bước 0/2163 loss 1.1026
+  epoch 29 bước 200/2163 loss 1.1300
+  epoch 29 bước 400/2163 loss 1.1306
+  epoch 29 bước 600/2163 loss 1.1300
+  epoch 29 bước 800/2163 loss 1.1305
+  epoch 29 bước 1000/2163 loss 1.1306
+  epoch 29 bước 1200/2163 loss 1.1306
+  epoch 29 bước 1400/2163 loss 1.1310
+  epoch 29 bước 1600/2163 loss 1.1311
+  epoch 29 bước 1800/2163 loss 1.1312
+  epoch 29 bước 2000/2163 loss 1.1314
+epoch 29/100 | train 1.1317 | val 1.1055 (ppl 3.02, acc 0.671) | 135s | VRAM đỉnh 0.58 GB
+  epoch 30 bước 0/2163 loss 1.1317
+  epoch 30 bước 200/2163 loss 1.1281
+  epoch 30 bước 400/2163 loss 1.1285
+  epoch 30 bước 600/2163 loss 1.1291
+  epoch 30 bước 800/2163 loss 1.1293
+  epoch 30 bước 1000/2163 loss 1.1296
+  epoch 30 bước 1200/2163 loss 1.1298
+  epoch 30 bước 1400/2163 loss 1.1299
+  epoch 30 bước 1600/2163 loss 1.1297
+  epoch 30 bước 1800/2163 loss 1.1298
+  epoch 30 bước 2000/2163 loss 1.1299
+epoch 30/100 | train 1.1299 | val 1.1032 (ppl 3.01, acc 0.671) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1032)
+  epoch 31 bước 0/2163 loss 1.1433
+  epoch 31 bước 200/2163 loss 1.1263
+  epoch 31 bước 400/2163 loss 1.1259
+  epoch 31 bước 600/2163 loss 1.1257
+  epoch 31 bước 800/2163 loss 1.1259
+  epoch 31 bước 1000/2163 loss 1.1266
+  epoch 31 bước 1200/2163 loss 1.1273
+  epoch 31 bước 1400/2163 loss 1.1277
+  epoch 31 bước 1600/2163 loss 1.1280
+  epoch 31 bước 1800/2163 loss 1.1279
+  epoch 31 bước 2000/2163 loss 1.1280
+epoch 31/100 | train 1.1281 | val 1.1028 (ppl 3.01, acc 0.671) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1028)
+  epoch 32 bước 0/2163 loss 1.1060
+  epoch 32 bước 200/2163 loss 1.1246
+  epoch 32 bước 400/2163 loss 1.1242
+  epoch 32 bước 600/2163 loss 1.1251
+  epoch 32 bước 800/2163 loss 1.1250
+  epoch 32 bước 1000/2163 loss 1.1255
+  epoch 32 bước 1200/2163 loss 1.1261
+  epoch 32 bước 1400/2163 loss 1.1262
+  epoch 32 bước 1600/2163 loss 1.1264
+  epoch 32 bước 1800/2163 loss 1.1265
+  epoch 32 bước 2000/2163 loss 1.1264
+epoch 32/100 | train 1.1266 | val 1.1020 (ppl 3.01, acc 0.672) | 134s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1020)
+  epoch 33 bước 0/2163 loss 1.1318
+  epoch 33 bước 200/2163 loss 1.1217
+  epoch 33 bước 400/2163 loss 1.1232
+  epoch 33 bước 600/2163 loss 1.1237
+  epoch 33 bước 800/2163 loss 1.1238
+  epoch 33 bước 1000/2163 loss 1.1241
+  epoch 33 bước 1200/2163 loss 1.1242
+  epoch 33 bước 1400/2163 loss 1.1241
+  epoch 33 bước 1600/2163 loss 1.1243
+  epoch 33 bước 1800/2163 loss 1.1244
+  epoch 33 bước 2000/2163 loss 1.1246
+epoch 33/100 | train 1.1247 | val 1.1001 (ppl 3.00, acc 0.672) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1001)
+  epoch 34 bước 0/2163 loss 1.1041
+  epoch 34 bước 200/2163 loss 1.1188
+  epoch 34 bước 400/2163 loss 1.1206
+  epoch 34 bước 600/2163 loss 1.1214
+  epoch 34 bước 800/2163 loss 1.1220
+  epoch 34 bước 1000/2163 loss 1.1221
+  epoch 34 bước 1200/2163 loss 1.1225
+  epoch 34 bước 1400/2163 loss 1.1229
+  epoch 34 bước 1600/2163 loss 1.1232
+  epoch 34 bước 1800/2163 loss 1.1232
+  epoch 34 bước 2000/2163 loss 1.1230
+epoch 34/100 | train 1.1230 | val 1.1000 (ppl 3.00, acc 0.672) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.1000)
+  epoch 35 bước 0/2163 loss 1.0842
+  epoch 35 bước 200/2163 loss 1.1185
+  epoch 35 bước 400/2163 loss 1.1188
+  epoch 35 bước 600/2163 loss 1.1190
+  epoch 35 bước 800/2163 loss 1.1193
+  epoch 35 bước 1000/2163 loss 1.1197
+  epoch 35 bước 1200/2163 loss 1.1200
+  epoch 35 bước 1400/2163 loss 1.1205
+  epoch 35 bước 1600/2163 loss 1.1208
+  epoch 35 bước 1800/2163 loss 1.1211
+  epoch 35 bước 2000/2163 loss 1.1213
+epoch 35/100 | train 1.1215 | val 1.0982 (ppl 3.00, acc 0.673) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0982)
+  epoch 36 bước 0/2163 loss 1.1151
+  epoch 36 bước 200/2163 loss 1.1170
+  epoch 36 bước 400/2163 loss 1.1176
+  epoch 36 bước 600/2163 loss 1.1181
+  epoch 36 bước 800/2163 loss 1.1186
+  epoch 36 bước 1000/2163 loss 1.1192
+  epoch 36 bước 1200/2163 loss 1.1195
+  epoch 36 bước 1400/2163 loss 1.1196
+  epoch 36 bước 1600/2163 loss 1.1196
+  epoch 36 bước 1800/2163 loss 1.1196
+  epoch 36 bước 2000/2163 loss 1.1198
+epoch 36/100 | train 1.1198 | val 1.0972 (ppl 3.00, acc 0.673) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0972)
+  epoch 37 bước 0/2163 loss 1.1150
+  epoch 37 bước 200/2163 loss 1.1153
+  epoch 37 bước 400/2163 loss 1.1160
+  epoch 37 bước 600/2163 loss 1.1161
+  epoch 37 bước 800/2163 loss 1.1165
+  epoch 37 bước 1000/2163 loss 1.1169
+  epoch 37 bước 1200/2163 loss 1.1171
+  epoch 37 bước 1400/2163 loss 1.1173
+  epoch 37 bước 1600/2163 loss 1.1177
+  epoch 37 bước 1800/2163 loss 1.1180
+  epoch 37 bước 2000/2163 loss 1.1181
+epoch 37/100 | train 1.1183 | val 1.0977 (ppl 3.00, acc 0.673) | 138s | VRAM đỉnh 0.58 GB
+  epoch 38 bước 0/2163 loss 1.1135
+  epoch 38 bước 200/2163 loss 1.1144
+  epoch 38 bước 400/2163 loss 1.1156
+  epoch 38 bước 600/2163 loss 1.1151
+  epoch 38 bước 800/2163 loss 1.1155
+  epoch 38 bước 1000/2163 loss 1.1157
+  epoch 38 bước 1200/2163 loss 1.1157
+  epoch 38 bước 1400/2163 loss 1.1160
+  epoch 38 bước 1600/2163 loss 1.1162
+  epoch 38 bước 1800/2163 loss 1.1166
+  epoch 38 bước 2000/2163 loss 1.1164
+epoch 38/100 | train 1.1166 | val 1.0969 (ppl 2.99, acc 0.673) | 135s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0969)
+  epoch 39 bước 0/2163 loss 1.0926
+  epoch 39 bước 200/2163 loss 1.1120
+  epoch 39 bước 400/2163 loss 1.1127
+  epoch 39 bước 600/2163 loss 1.1141
+  epoch 39 bước 800/2163 loss 1.1141
+  epoch 39 bước 1000/2163 loss 1.1147
+  epoch 39 bước 1200/2163 loss 1.1150
+  epoch 39 bước 1400/2163 loss 1.1153
+  epoch 39 bước 1600/2163 loss 1.1154
+  epoch 39 bước 1800/2163 loss 1.1154
+  epoch 39 bước 2000/2163 loss 1.1155
+epoch 39/100 | train 1.1157 | val 1.0955 (ppl 2.99, acc 0.673) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0955)
+  epoch 40 bước 0/2163 loss 1.1017
+  epoch 40 bước 200/2163 loss 1.1099
+  epoch 40 bước 400/2163 loss 1.1109
+  epoch 40 bước 600/2163 loss 1.1117
+  epoch 40 bước 800/2163 loss 1.1121
+  epoch 40 bước 1000/2163 loss 1.1124
+  epoch 40 bước 1200/2163 loss 1.1128
+  epoch 40 bước 1400/2163 loss 1.1129
+  epoch 40 bước 1600/2163 loss 1.1130
+  epoch 40 bước 1800/2163 loss 1.1133
+  epoch 40 bước 2000/2163 loss 1.1135
+epoch 40/100 | train 1.1139 | val 1.0945 (ppl 2.99, acc 0.674) | 134s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0945)
+  epoch 41 bước 0/2163 loss 1.1305
+  epoch 41 bước 200/2163 loss 1.1085
+  epoch 41 bước 400/2163 loss 1.1090
+  epoch 41 bước 600/2163 loss 1.1099
+  epoch 41 bước 800/2163 loss 1.1104
+  epoch 41 bước 1000/2163 loss 1.1108
+  epoch 41 bước 1200/2163 loss 1.1114
+  epoch 41 bước 1400/2163 loss 1.1118
+  epoch 41 bước 1600/2163 loss 1.1122
+  epoch 41 bước 1800/2163 loss 1.1125
+  epoch 41 bước 2000/2163 loss 1.1126
+epoch 41/100 | train 1.1127 | val 1.0938 (ppl 2.99, acc 0.674) | 134s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0938)
+  epoch 42 bước 0/2163 loss 1.0917
+  epoch 42 bước 200/2163 loss 1.1087
+  epoch 42 bước 400/2163 loss 1.1085
+  epoch 42 bước 600/2163 loss 1.1093
+  epoch 42 bước 800/2163 loss 1.1095
+  epoch 42 bước 1000/2163 loss 1.1097
+  epoch 42 bước 1200/2163 loss 1.1101
+  epoch 42 bước 1400/2163 loss 1.1103
+  epoch 42 bước 1600/2163 loss 1.1104
+  epoch 42 bước 1800/2163 loss 1.1109
+  epoch 42 bước 2000/2163 loss 1.1110
+epoch 42/100 | train 1.1111 | val 1.0939 (ppl 2.99, acc 0.674) | 135s | VRAM đỉnh 0.58 GB
+  epoch 43 bước 0/2163 loss 1.0914
+  epoch 43 bước 200/2163 loss 1.1071
+  epoch 43 bước 400/2163 loss 1.1067
+  epoch 43 bước 600/2163 loss 1.1075
+  epoch 43 bước 800/2163 loss 1.1074
+  epoch 43 bước 1000/2163 loss 1.1080
+  epoch 43 bước 1200/2163 loss 1.1082
+  epoch 43 bước 1400/2163 loss 1.1085
+  epoch 43 bước 1600/2163 loss 1.1090
+  epoch 43 bước 1800/2163 loss 1.1093
+  epoch 43 bước 2000/2163 loss 1.1096
+epoch 43/100 | train 1.1098 | val 1.0921 (ppl 2.98, acc 0.674) | 139s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0921)
+  epoch 44 bước 0/2163 loss 1.1349
+  epoch 44 bước 200/2163 loss 1.1068
+  epoch 44 bước 400/2163 loss 1.1077
+  epoch 44 bước 600/2163 loss 1.1063
+  epoch 44 bước 800/2163 loss 1.1069
+  epoch 44 bước 1000/2163 loss 1.1069
+  epoch 44 bước 1200/2163 loss 1.1069
+  epoch 44 bước 1400/2163 loss 1.1073
+  epoch 44 bước 1600/2163 loss 1.1076
+  epoch 44 bước 1800/2163 loss 1.1079
+  epoch 44 bước 2000/2163 loss 1.1079
+epoch 44/100 | train 1.1082 | val 1.0916 (ppl 2.98, acc 0.675) | 140s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0916)
+  epoch 45 bước 0/2163 loss 1.1080
+  epoch 45 bước 200/2163 loss 1.1025
+  epoch 45 bước 400/2163 loss 1.1047
+  epoch 45 bước 600/2163 loss 1.1054
+  epoch 45 bước 800/2163 loss 1.1056
+  epoch 45 bước 1000/2163 loss 1.1057
+  epoch 45 bước 1200/2163 loss 1.1059
+  epoch 45 bước 1400/2163 loss 1.1063
+  epoch 45 bước 1600/2163 loss 1.1065
+  epoch 45 bước 1800/2163 loss 1.1066
+  epoch 45 bước 2000/2163 loss 1.1068
+epoch 45/100 | train 1.1070 | val 1.0905 (ppl 2.98, acc 0.675) | 142s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0905)
+  epoch 46 bước 0/2163 loss 1.1115
+  epoch 46 bước 200/2163 loss 1.1016
+  epoch 46 bước 400/2163 loss 1.1029
+  epoch 46 bước 600/2163 loss 1.1035
+  epoch 46 bước 800/2163 loss 1.1042
+  epoch 46 bước 1000/2163 loss 1.1042
+  epoch 46 bước 1200/2163 loss 1.1047
+  epoch 46 bước 1400/2163 loss 1.1052
+  epoch 46 bước 1600/2163 loss 1.1058
+  epoch 46 bước 1800/2163 loss 1.1059
+  epoch 46 bước 2000/2163 loss 1.1059
+epoch 46/100 | train 1.1061 | val 1.0912 (ppl 2.98, acc 0.675) | 138s | VRAM đỉnh 0.58 GB
+  epoch 47 bước 0/2163 loss 1.0978
+  epoch 47 bước 200/2163 loss 1.1028
+  epoch 47 bước 400/2163 loss 1.1022
+  epoch 47 bước 600/2163 loss 1.1024
+  epoch 47 bước 800/2163 loss 1.1031
+  epoch 47 bước 1000/2163 loss 1.1036
+  epoch 47 bước 1200/2163 loss 1.1037
+  epoch 47 bước 1400/2163 loss 1.1039
+  epoch 47 bước 1600/2163 loss 1.1040
+  epoch 47 bước 1800/2163 loss 1.1042
+  epoch 47 bước 2000/2163 loss 1.1044
+epoch 47/100 | train 1.1046 | val 1.0894 (ppl 2.97, acc 0.675) | 141s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0894)
+  epoch 48 bước 0/2163 loss 1.1193
+  epoch 48 bước 200/2163 loss 1.0983
+  epoch 48 bước 400/2163 loss 1.0995
+  epoch 48 bước 600/2163 loss 1.1011
+  epoch 48 bước 800/2163 loss 1.1016
+  epoch 48 bước 1000/2163 loss 1.1021
+  epoch 48 bước 1200/2163 loss 1.1021
+  epoch 48 bước 1400/2163 loss 1.1024
+  epoch 48 bước 1600/2163 loss 1.1026
+  epoch 48 bước 1800/2163 loss 1.1029
+  epoch 48 bước 2000/2163 loss 1.1031
+epoch 48/100 | train 1.1032 | val 1.0894 (ppl 2.97, acc 0.675) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0894)
+  epoch 49 bước 0/2163 loss 1.1275
+  epoch 49 bước 200/2163 loss 1.0993
+  epoch 49 bước 400/2163 loss 1.0999
+  epoch 49 bước 600/2163 loss 1.1001
+  epoch 49 bước 800/2163 loss 1.1009
+  epoch 49 bước 1000/2163 loss 1.1010
+  epoch 49 bước 1200/2163 loss 1.1013
+  epoch 49 bước 1400/2163 loss 1.1015
+  epoch 49 bước 1600/2163 loss 1.1017
+  epoch 49 bước 1800/2163 loss 1.1018
+  epoch 49 bước 2000/2163 loss 1.1019
+epoch 49/100 | train 1.1019 | val 1.0885 (ppl 2.97, acc 0.676) | 142s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0885)
+  epoch 50 bước 0/2163 loss 1.0985
+  epoch 50 bước 200/2163 loss 1.1000
+  epoch 50 bước 400/2163 loss 1.0994
+  epoch 50 bước 600/2163 loss 1.0991
+  epoch 50 bước 800/2163 loss 1.0997
+  epoch 50 bước 1000/2163 loss 1.0997
+  epoch 50 bước 1200/2163 loss 1.1000
+  epoch 50 bước 1400/2163 loss 1.1002
+  epoch 50 bước 1600/2163 loss 1.1005
+  epoch 50 bước 1800/2163 loss 1.1007
+  epoch 50 bước 2000/2163 loss 1.1008
+epoch 50/100 | train 1.1009 | val 1.0883 (ppl 2.97, acc 0.676) | 154s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0883)
+  epoch 51 bước 0/2163 loss 1.0985
+  epoch 51 bước 200/2163 loss 1.0968
+  epoch 51 bước 400/2163 loss 1.0970
+  epoch 51 bước 600/2163 loss 1.0977
+  epoch 51 bước 800/2163 loss 1.0979
+  epoch 51 bước 1000/2163 loss 1.0983
+  epoch 51 bước 1200/2163 loss 1.0986
+  epoch 51 bước 1400/2163 loss 1.0988
+  epoch 51 bước 1600/2163 loss 1.0989
+  epoch 51 bước 1800/2163 loss 1.0991
+  epoch 51 bước 2000/2163 loss 1.0993
+epoch 51/100 | train 1.0995 | val 1.0880 (ppl 2.97, acc 0.676) | 164s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0880)
+  epoch 52 bước 0/2163 loss 1.0636
+  epoch 52 bước 200/2163 loss 1.0953
+  epoch 52 bước 400/2163 loss 1.0963
+  epoch 52 bước 600/2163 loss 1.0968
+  epoch 52 bước 800/2163 loss 1.0969
+  epoch 52 bước 1000/2163 loss 1.0970
+  epoch 52 bước 1200/2163 loss 1.0972
+  epoch 52 bước 1400/2163 loss 1.0975
+  epoch 52 bước 1600/2163 loss 1.0978
+  epoch 52 bước 1800/2163 loss 1.0980
+  epoch 52 bước 2000/2163 loss 1.0983
+epoch 52/100 | train 1.0982 | val 1.0871 (ppl 2.97, acc 0.676) | 164s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0871)
+  epoch 53 bước 0/2163 loss 1.1073
+  epoch 53 bước 200/2163 loss 1.0942
+  epoch 53 bước 400/2163 loss 1.0949
+  epoch 53 bước 600/2163 loss 1.0957
+  epoch 53 bước 800/2163 loss 1.0958
+  epoch 53 bước 1000/2163 loss 1.0960
+  epoch 53 bước 1200/2163 loss 1.0964
+  epoch 53 bước 1400/2163 loss 1.0968
+  epoch 53 bước 1600/2163 loss 1.0970
+  epoch 53 bước 1800/2163 loss 1.0969
+  epoch 53 bước 2000/2163 loss 1.0972
+epoch 53/100 | train 1.0972 | val 1.0871 (ppl 2.97, acc 0.676) | 165s | VRAM đỉnh 0.58 GB
+  epoch 54 bước 0/2163 loss 1.0861
+  epoch 54 bước 200/2163 loss 1.0926
+  epoch 54 bước 400/2163 loss 1.0932
+  epoch 54 bước 600/2163 loss 1.0939
+  epoch 54 bước 800/2163 loss 1.0942
+  epoch 54 bước 1000/2163 loss 1.0947
+  epoch 54 bước 1200/2163 loss 1.0948
+  epoch 54 bước 1400/2163 loss 1.0950
+  epoch 54 bước 1600/2163 loss 1.0954
+  epoch 54 bước 1800/2163 loss 1.0954
+  epoch 54 bước 2000/2163 loss 1.0958
+epoch 54/100 | train 1.0959 | val 1.0871 (ppl 2.97, acc 0.677) | 165s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0871)
+  epoch 55 bước 0/2163 loss 1.0718
+  epoch 55 bước 200/2163 loss 1.0911
+  epoch 55 bước 400/2163 loss 1.0918
+  epoch 55 bước 600/2163 loss 1.0931
+  epoch 55 bước 800/2163 loss 1.0939
+  epoch 55 bước 1000/2163 loss 1.0940
+  epoch 55 bước 1200/2163 loss 1.0942
+  epoch 55 bước 1400/2163 loss 1.0946
+  epoch 55 bước 1600/2163 loss 1.0947
+  epoch 55 bước 1800/2163 loss 1.0948
+  epoch 55 bước 2000/2163 loss 1.0948
+epoch 55/100 | train 1.0948 | val 1.0853 (ppl 2.96, acc 0.677) | 163s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0853)
+  epoch 56 bước 0/2163 loss 1.0645
+  epoch 56 bước 200/2163 loss 1.0895
+  epoch 56 bước 400/2163 loss 1.0918
+  epoch 56 bước 600/2163 loss 1.0919
+  epoch 56 bước 800/2163 loss 1.0919
+  epoch 56 bước 1000/2163 loss 1.0921
+  epoch 56 bước 1200/2163 loss 1.0924
+  epoch 56 bước 1400/2163 loss 1.0927
+  epoch 56 bước 1600/2163 loss 1.0929
+  epoch 56 bước 1800/2163 loss 1.0931
+  epoch 56 bước 2000/2163 loss 1.0933
+epoch 56/100 | train 1.0934 | val 1.0851 (ppl 2.96, acc 0.677) | 158s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0851)
+  epoch 57 bước 0/2163 loss 1.0727
+  epoch 57 bước 200/2163 loss 1.0881
+  epoch 57 bước 400/2163 loss 1.0897
+  epoch 57 bước 600/2163 loss 1.0904
+  epoch 57 bước 800/2163 loss 1.0910
+  epoch 57 bước 1000/2163 loss 1.0913
+  epoch 57 bước 1200/2163 loss 1.0914
+  epoch 57 bước 1400/2163 loss 1.0917
+  epoch 57 bước 1600/2163 loss 1.0922
+  epoch 57 bước 1800/2163 loss 1.0923
+  epoch 57 bước 2000/2163 loss 1.0925
+epoch 57/100 | train 1.0926 | val 1.0844 (ppl 2.96, acc 0.677) | 149s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0844)
+  epoch 58 bước 0/2163 loss 1.0815
+  epoch 58 bước 200/2163 loss 1.0884
+  epoch 58 bước 400/2163 loss 1.0888
+  epoch 58 bước 600/2163 loss 1.0896
+  epoch 58 bước 800/2163 loss 1.0898
+  epoch 58 bước 1000/2163 loss 1.0901
+  epoch 58 bước 1200/2163 loss 1.0901
+  epoch 58 bước 1400/2163 loss 1.0903
+  epoch 58 bước 1600/2163 loss 1.0907
+  epoch 58 bước 1800/2163 loss 1.0910
+  epoch 58 bước 2000/2163 loss 1.0912
+epoch 58/100 | train 1.0913 | val 1.0845 (ppl 2.96, acc 0.677) | 150s | VRAM đỉnh 0.58 GB
+  epoch 59 bước 0/2163 loss 1.0670
+  epoch 59 bước 200/2163 loss 1.0894
+  epoch 59 bước 400/2163 loss 1.0884
+  epoch 59 bước 600/2163 loss 1.0881
+  epoch 59 bước 800/2163 loss 1.0885
+  epoch 59 bước 1000/2163 loss 1.0890
+  epoch 59 bước 1200/2163 loss 1.0894
+  epoch 59 bước 1400/2163 loss 1.0895
+  epoch 59 bước 1600/2163 loss 1.0896
+  epoch 59 bước 1800/2163 loss 1.0899
+  epoch 59 bước 2000/2163 loss 1.0900
+epoch 59/100 | train 1.0902 | val 1.0834 (ppl 2.95, acc 0.677) | 154s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0834)
+  epoch 60 bước 0/2163 loss 1.0927
+  epoch 60 bước 200/2163 loss 1.0856
+  epoch 60 bước 400/2163 loss 1.0859
+  epoch 60 bước 600/2163 loss 1.0867
+  epoch 60 bước 800/2163 loss 1.0869
+  epoch 60 bước 1000/2163 loss 1.0871
+  epoch 60 bước 1200/2163 loss 1.0876
+  epoch 60 bước 1400/2163 loss 1.0878
+  epoch 60 bước 1600/2163 loss 1.0881
+  epoch 60 bước 1800/2163 loss 1.0884
+  epoch 60 bước 2000/2163 loss 1.0888
+epoch 60/100 | train 1.0890 | val 1.0834 (ppl 2.95, acc 0.677) | 141s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0834)
+  epoch 61 bước 0/2163 loss 1.0856
+  epoch 61 bước 200/2163 loss 1.0857
+  epoch 61 bước 400/2163 loss 1.0865
+  epoch 61 bước 600/2163 loss 1.0860
+  epoch 61 bước 800/2163 loss 1.0867
+  epoch 61 bước 1000/2163 loss 1.0871
+  epoch 61 bước 1200/2163 loss 1.0874
+  epoch 61 bước 1400/2163 loss 1.0876
+  epoch 61 bước 1600/2163 loss 1.0877
+  epoch 61 bước 1800/2163 loss 1.0877
+  epoch 61 bước 2000/2163 loss 1.0878
+epoch 61/100 | train 1.0879 | val 1.0829 (ppl 2.95, acc 0.678) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0829)
+  epoch 62 bước 0/2163 loss 1.0985
+  epoch 62 bước 200/2163 loss 1.0829
+  epoch 62 bước 400/2163 loss 1.0850
+  epoch 62 bước 600/2163 loss 1.0853
+  epoch 62 bước 800/2163 loss 1.0857
+  epoch 62 bước 1000/2163 loss 1.0859
+  epoch 62 bước 1200/2163 loss 1.0863
+  epoch 62 bước 1400/2163 loss 1.0865
+  epoch 62 bước 1600/2163 loss 1.0866
+  epoch 62 bước 1800/2163 loss 1.0867
+  epoch 62 bước 2000/2163 loss 1.0868
+epoch 62/100 | train 1.0869 | val 1.0826 (ppl 2.95, acc 0.678) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0826)
+  epoch 63 bước 0/2163 loss 1.0542
+  epoch 63 bước 200/2163 loss 1.0837
+  epoch 63 bước 400/2163 loss 1.0834
+  epoch 63 bước 600/2163 loss 1.0841
+  epoch 63 bước 800/2163 loss 1.0847
+  epoch 63 bước 1000/2163 loss 1.0848
+  epoch 63 bước 1200/2163 loss 1.0850
+  epoch 63 bước 1400/2163 loss 1.0851
+  epoch 63 bước 1600/2163 loss 1.0853
+  epoch 63 bước 1800/2163 loss 1.0853
+  epoch 63 bước 2000/2163 loss 1.0856
+epoch 63/100 | train 1.0859 | val 1.0820 (ppl 2.95, acc 0.678) | 140s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0820)
+  epoch 64 bước 0/2163 loss 1.0871
+  epoch 64 bước 200/2163 loss 1.0819
+  epoch 64 bước 400/2163 loss 1.0820
+  epoch 64 bước 600/2163 loss 1.0824
+  epoch 64 bước 800/2163 loss 1.0830
+  epoch 64 bước 1000/2163 loss 1.0834
+  epoch 64 bước 1200/2163 loss 1.0836
+  epoch 64 bước 1400/2163 loss 1.0841
+  epoch 64 bước 1600/2163 loss 1.0844
+  epoch 64 bước 1800/2163 loss 1.0845
+  epoch 64 bước 2000/2163 loss 1.0845
+epoch 64/100 | train 1.0847 | val 1.0817 (ppl 2.95, acc 0.678) | 140s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0817)
+  epoch 65 bước 0/2163 loss 1.0816
+  epoch 65 bước 200/2163 loss 1.0809
+  epoch 65 bước 400/2163 loss 1.0816
+  epoch 65 bước 600/2163 loss 1.0826
+  epoch 65 bước 800/2163 loss 1.0828
+  epoch 65 bước 1000/2163 loss 1.0832
+  epoch 65 bước 1200/2163 loss 1.0833
+  epoch 65 bước 1400/2163 loss 1.0833
+  epoch 65 bước 1600/2163 loss 1.0834
+  epoch 65 bước 1800/2163 loss 1.0838
+  epoch 65 bước 2000/2163 loss 1.0837
+epoch 65/100 | train 1.0837 | val 1.0809 (ppl 2.95, acc 0.678) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0809)
+  epoch 66 bước 0/2163 loss 1.0800
+  epoch 66 bước 200/2163 loss 1.0822
+  epoch 66 bước 400/2163 loss 1.0812
+  epoch 66 bước 600/2163 loss 1.0822
+  epoch 66 bước 800/2163 loss 1.0821
+  epoch 66 bước 1000/2163 loss 1.0823
+  epoch 66 bước 1200/2163 loss 1.0823
+  epoch 66 bước 1400/2163 loss 1.0823
+  epoch 66 bước 1600/2163 loss 1.0823
+  epoch 66 bước 1800/2163 loss 1.0824
+  epoch 66 bước 2000/2163 loss 1.0826
+epoch 66/100 | train 1.0828 | val 1.0814 (ppl 2.95, acc 0.678) | 137s | VRAM đỉnh 0.58 GB
+  epoch 67 bước 0/2163 loss 1.0517
+  epoch 67 bước 200/2163 loss 1.0800
+  epoch 67 bước 400/2163 loss 1.0801
+  epoch 67 bước 600/2163 loss 1.0804
+  epoch 67 bước 800/2163 loss 1.0806
+  epoch 67 bước 1000/2163 loss 1.0809
+  epoch 67 bước 1200/2163 loss 1.0812
+  epoch 67 bước 1400/2163 loss 1.0813
+  epoch 67 bước 1600/2163 loss 1.0813
+  epoch 67 bước 1800/2163 loss 1.0815
+  epoch 67 bước 2000/2163 loss 1.0817
+epoch 67/100 | train 1.0818 | val 1.0807 (ppl 2.95, acc 0.678) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0807)
+  epoch 68 bước 0/2163 loss 1.0863
+  epoch 68 bước 200/2163 loss 1.0782
+  epoch 68 bước 400/2163 loss 1.0795
+  epoch 68 bước 600/2163 loss 1.0798
+  epoch 68 bước 800/2163 loss 1.0800
+  epoch 68 bước 1000/2163 loss 1.0801
+  epoch 68 bước 1200/2163 loss 1.0803
+  epoch 68 bước 1400/2163 loss 1.0805
+  epoch 68 bước 1600/2163 loss 1.0805
+  epoch 68 bước 1800/2163 loss 1.0806
+  epoch 68 bước 2000/2163 loss 1.0807
+epoch 68/100 | train 1.0808 | val 1.0806 (ppl 2.95, acc 0.678) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0806)
+  epoch 69 bước 0/2163 loss 1.0718
+  epoch 69 bước 200/2163 loss 1.0768
+  epoch 69 bước 400/2163 loss 1.0776
+  epoch 69 bước 600/2163 loss 1.0784
+  epoch 69 bước 800/2163 loss 1.0788
+  epoch 69 bước 1000/2163 loss 1.0793
+  epoch 69 bước 1200/2163 loss 1.0796
+  epoch 69 bước 1400/2163 loss 1.0796
+  epoch 69 bước 1600/2163 loss 1.0797
+  epoch 69 bước 1800/2163 loss 1.0796
+  epoch 69 bước 2000/2163 loss 1.0797
+epoch 69/100 | train 1.0799 | val 1.0800 (ppl 2.94, acc 0.678) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0800)
+  epoch 70 bước 0/2163 loss 1.0667
+  epoch 70 bước 200/2163 loss 1.0782
+  epoch 70 bước 400/2163 loss 1.0775
+  epoch 70 bước 600/2163 loss 1.0783
+  epoch 70 bước 800/2163 loss 1.0782
+  epoch 70 bước 1000/2163 loss 1.0784
+  epoch 70 bước 1200/2163 loss 1.0785
+  epoch 70 bước 1400/2163 loss 1.0784
+  epoch 70 bước 1600/2163 loss 1.0783
+  epoch 70 bước 1800/2163 loss 1.0786
+  epoch 70 bước 2000/2163 loss 1.0789
+epoch 70/100 | train 1.0790 | val 1.0803 (ppl 2.95, acc 0.678) | 137s | VRAM đỉnh 0.58 GB
+  epoch 71 bước 0/2163 loss 1.0357
+  epoch 71 bước 200/2163 loss 1.0741
+  epoch 71 bước 400/2163 loss 1.0756
+  epoch 71 bước 600/2163 loss 1.0763
+  epoch 71 bước 800/2163 loss 1.0765
+  epoch 71 bước 1000/2163 loss 1.0769
+  epoch 71 bước 1200/2163 loss 1.0772
+  epoch 71 bước 1400/2163 loss 1.0772
+  epoch 71 bước 1600/2163 loss 1.0774
+  epoch 71 bước 1800/2163 loss 1.0776
+  epoch 71 bước 2000/2163 loss 1.0778
+epoch 71/100 | train 1.0780 | val 1.0797 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0797)
+  epoch 72 bước 0/2163 loss 1.0880
+  epoch 72 bước 200/2163 loss 1.0769
+  epoch 72 bước 400/2163 loss 1.0762
+  epoch 72 bước 600/2163 loss 1.0760
+  epoch 72 bước 800/2163 loss 1.0761
+  epoch 72 bước 1000/2163 loss 1.0760
+  epoch 72 bước 1200/2163 loss 1.0762
+  epoch 72 bước 1400/2163 loss 1.0765
+  epoch 72 bước 1600/2163 loss 1.0767
+  epoch 72 bước 1800/2163 loss 1.0768
+  epoch 72 bước 2000/2163 loss 1.0769
+epoch 72/100 | train 1.0771 | val 1.0800 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  epoch 73 bước 0/2163 loss 1.0771
+  epoch 73 bước 200/2163 loss 1.0756
+  epoch 73 bước 400/2163 loss 1.0757
+  epoch 73 bước 600/2163 loss 1.0754
+  epoch 73 bước 800/2163 loss 1.0753
+  epoch 73 bước 1000/2163 loss 1.0753
+  epoch 73 bước 1200/2163 loss 1.0754
+  epoch 73 bước 1400/2163 loss 1.0756
+  epoch 73 bước 1600/2163 loss 1.0759
+  epoch 73 bước 1800/2163 loss 1.0759
+  epoch 73 bước 2000/2163 loss 1.0760
+epoch 73/100 | train 1.0763 | val 1.0789 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0789)
+  epoch 74 bước 0/2163 loss 1.0982
+  epoch 74 bước 200/2163 loss 1.0719
+  epoch 74 bước 400/2163 loss 1.0730
+  epoch 74 bước 600/2163 loss 1.0735
+  epoch 74 bước 800/2163 loss 1.0743
+  epoch 74 bước 1000/2163 loss 1.0749
+  epoch 74 bước 1200/2163 loss 1.0748
+  epoch 74 bước 1400/2163 loss 1.0750
+  epoch 74 bước 1600/2163 loss 1.0752
+  epoch 74 bước 1800/2163 loss 1.0754
+  epoch 74 bước 2000/2163 loss 1.0753
+epoch 74/100 | train 1.0754 | val 1.0785 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0785)
+  epoch 75 bước 0/2163 loss 1.0707
+  epoch 75 bước 200/2163 loss 1.0720
+  epoch 75 bước 400/2163 loss 1.0723
+  epoch 75 bước 600/2163 loss 1.0730
+  epoch 75 bước 800/2163 loss 1.0735
+  epoch 75 bước 1000/2163 loss 1.0735
+  epoch 75 bước 1200/2163 loss 1.0737
+  epoch 75 bước 1400/2163 loss 1.0740
+  epoch 75 bước 1600/2163 loss 1.0741
+  epoch 75 bước 1800/2163 loss 1.0743
+  epoch 75 bước 2000/2163 loss 1.0746
+epoch 75/100 | train 1.0746 | val 1.0794 (ppl 2.94, acc 0.679) | 136s | VRAM đỉnh 0.58 GB
+  epoch 76 bước 0/2163 loss 1.0926
+  epoch 76 bước 200/2163 loss 1.0719
+  epoch 76 bước 400/2163 loss 1.0723
+  epoch 76 bước 600/2163 loss 1.0727
+  epoch 76 bước 800/2163 loss 1.0729
+  epoch 76 bước 1000/2163 loss 1.0731
+  epoch 76 bước 1200/2163 loss 1.0736
+  epoch 76 bước 1400/2163 loss 1.0735
+  epoch 76 bước 1600/2163 loss 1.0736
+  epoch 76 bước 1800/2163 loss 1.0738
+  epoch 76 bước 2000/2163 loss 1.0739
+epoch 76/100 | train 1.0739 | val 1.0782 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0782)
+  epoch 77 bước 0/2163 loss 1.0877
+  epoch 77 bước 200/2163 loss 1.0706
+  epoch 77 bước 400/2163 loss 1.0711
+  epoch 77 bước 600/2163 loss 1.0715
+  epoch 77 bước 800/2163 loss 1.0723
+  epoch 77 bước 1000/2163 loss 1.0722
+  epoch 77 bước 1200/2163 loss 1.0721
+  epoch 77 bước 1400/2163 loss 1.0721
+  epoch 77 bước 1600/2163 loss 1.0723
+  epoch 77 bước 1800/2163 loss 1.0726
+  epoch 77 bước 2000/2163 loss 1.0729
+epoch 77/100 | train 1.0730 | val 1.0788 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  epoch 78 bước 0/2163 loss 1.0669
+  epoch 78 bước 200/2163 loss 1.0698
+  epoch 78 bước 400/2163 loss 1.0705
+  epoch 78 bước 600/2163 loss 1.0713
+  epoch 78 bước 800/2163 loss 1.0713
+  epoch 78 bước 1000/2163 loss 1.0718
+  epoch 78 bước 1200/2163 loss 1.0718
+  epoch 78 bước 1400/2163 loss 1.0722
+  epoch 78 bước 1600/2163 loss 1.0723
+  epoch 78 bước 1800/2163 loss 1.0724
+  epoch 78 bước 2000/2163 loss 1.0723
+epoch 78/100 | train 1.0724 | val 1.0778 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0778)
+  epoch 79 bước 0/2163 loss 1.0617
+  epoch 79 bước 200/2163 loss 1.0698
+  epoch 79 bước 400/2163 loss 1.0702
+  epoch 79 bước 600/2163 loss 1.0711
+  epoch 79 bước 800/2163 loss 1.0709
+  epoch 79 bước 1000/2163 loss 1.0712
+  epoch 79 bước 1200/2163 loss 1.0711
+  epoch 79 bước 1400/2163 loss 1.0713
+  epoch 79 bước 1600/2163 loss 1.0715
+  epoch 79 bước 1800/2163 loss 1.0713
+  epoch 79 bước 2000/2163 loss 1.0714
+epoch 79/100 | train 1.0716 | val 1.0778 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0778)
+  epoch 80 bước 0/2163 loss 1.0829
+  epoch 80 bước 200/2163 loss 1.0683
+  epoch 80 bước 400/2163 loss 1.0696
+  epoch 80 bước 600/2163 loss 1.0698
+  epoch 80 bước 800/2163 loss 1.0694
+  epoch 80 bước 1000/2163 loss 1.0698
+  epoch 80 bước 1200/2163 loss 1.0702
+  epoch 80 bước 1400/2163 loss 1.0703
+  epoch 80 bước 1600/2163 loss 1.0706
+  epoch 80 bước 1800/2163 loss 1.0707
+  epoch 80 bước 2000/2163 loss 1.0709
+epoch 80/100 | train 1.0710 | val 1.0777 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0777)
+  epoch 81 bước 0/2163 loss 1.0749
+  epoch 81 bước 200/2163 loss 1.0684
+  epoch 81 bước 400/2163 loss 1.0686
+  epoch 81 bước 600/2163 loss 1.0687
+  epoch 81 bước 800/2163 loss 1.0688
+  epoch 81 bước 1000/2163 loss 1.0691
+  epoch 81 bước 1200/2163 loss 1.0692
+  epoch 81 bước 1400/2163 loss 1.0694
+  epoch 81 bước 1600/2163 loss 1.0695
+  epoch 81 bước 1800/2163 loss 1.0697
+  epoch 81 bước 2000/2163 loss 1.0698
+epoch 81/100 | train 1.0702 | val 1.0778 (ppl 2.94, acc 0.679) | 137s | VRAM đỉnh 0.58 GB
+  epoch 82 bước 0/2163 loss 1.0678
+  epoch 82 bước 200/2163 loss 1.0691
+  epoch 82 bước 400/2163 loss 1.0692
+  epoch 82 bước 600/2163 loss 1.0692
+  epoch 82 bước 800/2163 loss 1.0691
+  epoch 82 bước 1000/2163 loss 1.0691
+  epoch 82 bước 1200/2163 loss 1.0691
+  epoch 82 bước 1400/2163 loss 1.0692
+  epoch 82 bước 1600/2163 loss 1.0694
+  epoch 82 bước 1800/2163 loss 1.0694
+  epoch 82 bước 2000/2163 loss 1.0694
+epoch 82/100 | train 1.0695 | val 1.0776 (ppl 2.94, acc 0.680) | 136s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0776)
+  epoch 83 bước 0/2163 loss 1.0766
+  epoch 83 bước 200/2163 loss 1.0676
+  epoch 83 bước 400/2163 loss 1.0684
+  epoch 83 bước 600/2163 loss 1.0687
+  epoch 83 bước 800/2163 loss 1.0685
+  epoch 83 bước 1000/2163 loss 1.0685
+  epoch 83 bước 1200/2163 loss 1.0688
+  epoch 83 bước 1400/2163 loss 1.0689
+  epoch 83 bước 1600/2163 loss 1.0687
+  epoch 83 bước 1800/2163 loss 1.0688
+  epoch 83 bước 2000/2163 loss 1.0690
+epoch 83/100 | train 1.0690 | val 1.0775 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0775)
+  epoch 84 bước 0/2163 loss 1.0843
+  epoch 84 bước 200/2163 loss 1.0678
+  epoch 84 bước 400/2163 loss 1.0677
+  epoch 84 bước 600/2163 loss 1.0680
+  epoch 84 bước 800/2163 loss 1.0675
+  epoch 84 bước 1000/2163 loss 1.0675
+  epoch 84 bước 1200/2163 loss 1.0678
+  epoch 84 bước 1400/2163 loss 1.0680
+  epoch 84 bước 1600/2163 loss 1.0680
+  epoch 84 bước 1800/2163 loss 1.0682
+  epoch 84 bước 2000/2163 loss 1.0683
+epoch 84/100 | train 1.0683 | val 1.0771 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0771)
+  epoch 85 bước 0/2163 loss 1.0530
+  epoch 85 bước 200/2163 loss 1.0678
+  epoch 85 bước 400/2163 loss 1.0674
+  epoch 85 bước 600/2163 loss 1.0676
+  epoch 85 bước 800/2163 loss 1.0672
+  epoch 85 bước 1000/2163 loss 1.0674
+  epoch 85 bước 1200/2163 loss 1.0675
+  epoch 85 bước 1400/2163 loss 1.0676
+  epoch 85 bước 1600/2163 loss 1.0677
+  epoch 85 bước 1800/2163 loss 1.0678
+  epoch 85 bước 2000/2163 loss 1.0679
+epoch 85/100 | train 1.0680 | val 1.0768 (ppl 2.94, acc 0.680) | 138s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0768)
+  epoch 86 bước 0/2163 loss 1.0470
+  epoch 86 bước 200/2163 loss 1.0651
+  epoch 86 bước 400/2163 loss 1.0656
+  epoch 86 bước 600/2163 loss 1.0660
+  epoch 86 bước 800/2163 loss 1.0664
+  epoch 86 bước 1000/2163 loss 1.0665
+  epoch 86 bước 1200/2163 loss 1.0665
+  epoch 86 bước 1400/2163 loss 1.0666
+  epoch 86 bước 1600/2163 loss 1.0666
+  epoch 86 bước 1800/2163 loss 1.0668
+  epoch 86 bước 2000/2163 loss 1.0670
+epoch 86/100 | train 1.0673 | val 1.0768 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0768)
+  epoch 87 bước 0/2163 loss 1.0349
+  epoch 87 bước 200/2163 loss 1.0661
+  epoch 87 bước 400/2163 loss 1.0664
+  epoch 87 bước 600/2163 loss 1.0667
+  epoch 87 bước 800/2163 loss 1.0663
+  epoch 87 bước 1000/2163 loss 1.0664
+  epoch 87 bước 1200/2163 loss 1.0663
+  epoch 87 bước 1400/2163 loss 1.0662
+  epoch 87 bước 1600/2163 loss 1.0663
+  epoch 87 bước 1800/2163 loss 1.0666
+  epoch 87 bước 2000/2163 loss 1.0667
+epoch 87/100 | train 1.0668 | val 1.0771 (ppl 2.94, acc 0.680) | 138s | VRAM đỉnh 0.58 GB
+  epoch 88 bước 0/2163 loss 1.0640
+  epoch 88 bước 200/2163 loss 1.0648
+  epoch 88 bước 400/2163 loss 1.0657
+  epoch 88 bước 600/2163 loss 1.0657
+  epoch 88 bước 800/2163 loss 1.0656
+  epoch 88 bước 1000/2163 loss 1.0656
+  epoch 88 bước 1200/2163 loss 1.0660
+  epoch 88 bước 1400/2163 loss 1.0660
+  epoch 88 bước 1600/2163 loss 1.0660
+  epoch 88 bước 1800/2163 loss 1.0662
+  epoch 88 bước 2000/2163 loss 1.0663
+epoch 88/100 | train 1.0663 | val 1.0769 (ppl 2.94, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 89 bước 0/2163 loss 1.0629
+  epoch 89 bước 200/2163 loss 1.0651
+  epoch 89 bước 400/2163 loss 1.0649
+  epoch 89 bước 600/2163 loss 1.0653
+  epoch 89 bước 800/2163 loss 1.0653
+  epoch 89 bước 1000/2163 loss 1.0654
+  epoch 89 bước 1200/2163 loss 1.0655
+  epoch 89 bước 1400/2163 loss 1.0653
+  epoch 89 bước 1600/2163 loss 1.0656
+  epoch 89 bước 1800/2163 loss 1.0657
+  epoch 89 bước 2000/2163 loss 1.0659
+epoch 89/100 | train 1.0659 | val 1.0764 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0764)
+  epoch 90 bước 0/2163 loss 1.0713
+  epoch 90 bước 200/2163 loss 1.0638
+  epoch 90 bước 400/2163 loss 1.0641
+  epoch 90 bước 600/2163 loss 1.0648
+  epoch 90 bước 800/2163 loss 1.0651
+  epoch 90 bước 1000/2163 loss 1.0652
+  epoch 90 bước 1200/2163 loss 1.0652
+  epoch 90 bước 1400/2163 loss 1.0653
+  epoch 90 bước 1600/2163 loss 1.0654
+  epoch 90 bước 1800/2163 loss 1.0655
+  epoch 90 bước 2000/2163 loss 1.0656
+epoch 90/100 | train 1.0655 | val 1.0765 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 91 bước 0/2163 loss 1.0624
+  epoch 91 bước 200/2163 loss 1.0636
+  epoch 91 bước 400/2163 loss 1.0637
+  epoch 91 bước 600/2163 loss 1.0643
+  epoch 91 bước 800/2163 loss 1.0640
+  epoch 91 bước 1000/2163 loss 1.0641
+  epoch 91 bước 1200/2163 loss 1.0643
+  epoch 91 bước 1400/2163 loss 1.0646
+  epoch 91 bước 1600/2163 loss 1.0649
+  epoch 91 bước 1800/2163 loss 1.0650
+  epoch 91 bước 2000/2163 loss 1.0650
+epoch 91/100 | train 1.0651 | val 1.0767 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 92 bước 0/2163 loss 1.0637
+  epoch 92 bước 200/2163 loss 1.0628
+  epoch 92 bước 400/2163 loss 1.0639
+  epoch 92 bước 600/2163 loss 1.0637
+  epoch 92 bước 800/2163 loss 1.0642
+  epoch 92 bước 1000/2163 loss 1.0640
+  epoch 92 bước 1200/2163 loss 1.0641
+  epoch 92 bước 1400/2163 loss 1.0640
+  epoch 92 bước 1600/2163 loss 1.0643
+  epoch 92 bước 1800/2163 loss 1.0644
+  epoch 92 bước 2000/2163 loss 1.0646
+epoch 92/100 | train 1.0647 | val 1.0762 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0762)
+  epoch 93 bước 0/2163 loss 1.0735
+  epoch 93 bước 200/2163 loss 1.0627
+  epoch 93 bước 400/2163 loss 1.0637
+  epoch 93 bước 600/2163 loss 1.0634
+  epoch 93 bước 800/2163 loss 1.0641
+  epoch 93 bước 1000/2163 loss 1.0641
+  epoch 93 bước 1200/2163 loss 1.0644
+  epoch 93 bước 1400/2163 loss 1.0645
+  epoch 93 bước 1600/2163 loss 1.0647
+  epoch 93 bước 1800/2163 loss 1.0645
+  epoch 93 bước 2000/2163 loss 1.0646
+epoch 93/100 | train 1.0645 | val 1.0760 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0760)
+  epoch 94 bước 0/2163 loss 1.0760
+  epoch 94 bước 200/2163 loss 1.0637
+  epoch 94 bước 400/2163 loss 1.0630
+  epoch 94 bước 600/2163 loss 1.0629
+  epoch 94 bước 800/2163 loss 1.0634
+  epoch 94 bước 1000/2163 loss 1.0636
+  epoch 94 bước 1200/2163 loss 1.0637
+  epoch 94 bước 1400/2163 loss 1.0639
+  epoch 94 bước 1600/2163 loss 1.0639
+  epoch 94 bước 1800/2163 loss 1.0639
+  epoch 94 bước 2000/2163 loss 1.0640
+epoch 94/100 | train 1.0641 | val 1.0760 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0760)
+  epoch 95 bước 0/2163 loss 1.0558
+  epoch 95 bước 200/2163 loss 1.0627
+  epoch 95 bước 400/2163 loss 1.0638
+  epoch 95 bước 600/2163 loss 1.0639
+  epoch 95 bước 800/2163 loss 1.0640
+  epoch 95 bước 1000/2163 loss 1.0635
+  epoch 95 bước 1200/2163 loss 1.0634
+  epoch 95 bước 1400/2163 loss 1.0634
+  epoch 95 bước 1600/2163 loss 1.0636
+  epoch 95 bước 1800/2163 loss 1.0637
+  epoch 95 bước 2000/2163 loss 1.0638
+epoch 95/100 | train 1.0638 | val 1.0759 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0759)
+  epoch 96 bước 0/2163 loss 1.0605
+  epoch 96 bước 200/2163 loss 1.0620
+  epoch 96 bước 400/2163 loss 1.0627
+  epoch 96 bước 600/2163 loss 1.0627
+  epoch 96 bước 800/2163 loss 1.0632
+  epoch 96 bước 1000/2163 loss 1.0634
+  epoch 96 bước 1200/2163 loss 1.0635
+  epoch 96 bước 1400/2163 loss 1.0636
+  epoch 96 bước 1600/2163 loss 1.0636
+  epoch 96 bước 1800/2163 loss 1.0636
+  epoch 96 bước 2000/2163 loss 1.0638
+epoch 96/100 | train 1.0637 | val 1.0761 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 97 bước 0/2163 loss 1.0080
+  epoch 97 bước 200/2163 loss 1.0590
+  epoch 97 bước 400/2163 loss 1.0615
+  epoch 97 bước 600/2163 loss 1.0629
+  epoch 97 bước 800/2163 loss 1.0632
+  epoch 97 bước 1000/2163 loss 1.0632
+  epoch 97 bước 1200/2163 loss 1.0628
+  epoch 97 bước 1400/2163 loss 1.0631
+  epoch 97 bước 1600/2163 loss 1.0632
+  epoch 97 bước 1800/2163 loss 1.0632
+  epoch 97 bước 2000/2163 loss 1.0633
+epoch 97/100 | train 1.0634 | val 1.0762 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 98 bước 0/2163 loss 1.0819
+  epoch 98 bước 200/2163 loss 1.0606
+  epoch 98 bước 400/2163 loss 1.0613
+  epoch 98 bước 600/2163 loss 1.0613
+  epoch 98 bước 800/2163 loss 1.0618
+  epoch 98 bước 1000/2163 loss 1.0619
+  epoch 98 bước 1200/2163 loss 1.0621
+  epoch 98 bước 1400/2163 loss 1.0624
+  epoch 98 bước 1600/2163 loss 1.0626
+  epoch 98 bước 1800/2163 loss 1.0627
+  epoch 98 bước 2000/2163 loss 1.0628
+epoch 98/100 | train 1.0630 | val 1.0759 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  -> lưu best.pt (val 1.0759)
+  epoch 99 bước 0/2163 loss 1.0626
+  epoch 99 bước 200/2163 loss 1.0608
+  epoch 99 bước 400/2163 loss 1.0626
+  epoch 99 bước 600/2163 loss 1.0627
+  epoch 99 bước 800/2163 loss 1.0627
+  epoch 99 bước 1000/2163 loss 1.0627
+  epoch 99 bước 1200/2163 loss 1.0627
+  epoch 99 bước 1400/2163 loss 1.0626
+  epoch 99 bước 1600/2163 loss 1.0626
+  epoch 99 bước 1800/2163 loss 1.0628
+  epoch 99 bước 2000/2163 loss 1.0630
+epoch 99/100 | train 1.0630 | val 1.0763 (ppl 2.93, acc 0.680) | 137s | VRAM đỉnh 0.58 GB
+  epoch 100 bước 0/2163 loss 1.0775
+  epoch 100 bước 200/2163 loss 1.0615
+  epoch 100 bước 400/2163 loss 1.0620
+  epoch 100 bước 600/2163 loss 1.0620
+  epoch 100 bước 800/2163 loss 1.0624
+  epoch 100 bước 1000/2163 loss 1.0626
+  epoch 100 bước 1200/2163 loss 1.0627
+  epoch 100 bước 1400/2163 loss 1.0628
+  epoch 100 bước 1600/2163 loss 1.0628
+  epoch 100 bước 1800/2163 loss 1.0629
+  epoch 100 bước 2000/2163 loss 1.0628
+epoch 100/100 | train 1.0629 | val 1.0763 (ppl 2.93, acc 0.680) | 136s | VRAM đỉnh 0.58 GB
